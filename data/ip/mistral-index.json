@@ -1,0 +1,18 @@
+{
+  "feed_id": "mistral-index",
+  "vendor": "Mistral",
+  "label": "MistralAI-Index",
+  "source_url": "https://mistral.ai/mistralai-index-ips.json",
+  "creation_time": "2026-04-19T12:00:00.000000",
+  "fetched_at": "2026-12-23T03:59:16.280Z",
+  "prefix_count": 2,
+  "ipv4_prefix_count": 2,
+  "ipv6_prefix_count": 0,
+  "ip_count": 2,
+  "ipv4_unmerged_count": 2,
+  "ipv6_count": "0",
+  "prefixes": [
+    "20.240.192.194/32",
+    "135.225.57.92/32"
+  ]
+}

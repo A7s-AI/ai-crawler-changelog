@@ -1,0 +1,16 @@
+name: "AI Crawler Check"
+description: "See which AI search, assistant and training crawlers your robots.txt lets in. Runs on your runner and sends nothing anywhere."
+branding:
+  icon: "shield"
+  color: "blue"
+inputs:
+  url:
+    description: "Target site origin or URL (e.g. https://example.com)."
+    required: true
+  fail_on_blocked_search:
+    description: "Exit with a non-zero status code if any AI search crawler is blocked."
+    required: false
+    default: "false"
+runs:
+  using: "node24"
+  main: "scripts/check-action.mjs"

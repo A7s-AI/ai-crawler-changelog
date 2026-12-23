@@ -1,0 +1,153 @@
+name: Daily IP Feed Update
+
+on:
+  schedule:
+    # Run daily off-hour (03:23 UTC) to avoid top-of-hour spikes.
+    - cron: "23 3 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: daily-ip-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+
+      - name: Restore consecutive failure streak state
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: data/failure-streak.json
+          key: failure-streak-${{ github.run_id }}
+          restore-keys: |
+            failure-streak-
+
+      - name: Fetch official IP feeds and check documentation hashes
+        run: node scripts/update.mjs
+
+      - name: Rebuild derived artifacts
+        run: node scripts/build.mjs
+
+      - name: Run unit tests
+        run: node --test
+
+      - name: Commit updated snapshots and artifacts
+        run: |
+          if [ -n "$(git status --porcelain -- data/ip data/history data/docs-state.json CHANGELOG.md changes.json feed.xml assets/openai-combined-ipv4.svg QUOTES.md README.md README.zh-CN.md)" ]; then
+            git -c user.name='A7s AI' -c user.email='builder@a7s.ai' add \
+              data/ip data/history data/docs-state.json \
+              CHANGELOG.md changes.json feed.xml assets/openai-combined-ipv4.svg QUOTES.md README.md README.zh-CN.md
+            git -c user.name='A7s AI' -c user.email='builder@a7s.ai' commit -m "chore(data): update AI crawler IP snapshots ($(date -u +%Y-%m-%d))"
+            git push
+          else
+            echo "No snapshot changes to commit."
+          fi
+
+      - name: Open deduplicated issues for 3-day failures or doc changes
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          node --input-type=module << 'EOF'
+          import fs from "node:fs";
+          import crypto from "node:crypto";
+          import { execFileSync } from "node:child_process";
+
+          const status = JSON.parse(fs.readFileSync("data/status.json", "utf8"));
+          const items = [];
+
+          if (Array.isArray(status.alert_anomalies) && status.alert_anomalies.length > 0) {
+            const sig = crypto
+              .createHash("sha256")
+              .update(status.alert_anomalies.map((a) => `${a.feed_id}:${a.reason}`).sort().join("\n"))
+              .digest("hex")
+              .slice(0, 12);
+            items.push({
+              marker: `anomaly-sig:${sig}`,
+              title: `[Guardrail] IP feed failed >= 3 consecutive days (${status.alert_anomalies.length}) [${sig}]`,
+              body: [
+                "One or more IP feeds failed or triggered a guardrail for at least 3 consecutive days. Existing snapshots were preserved.",
+                "",
+                ...status.alert_anomalies.map((a) => `- \`${a.feed_id}\` (${a.consecutive_days} days): ${a.reason} (${a.source_url})`),
+                "",
+                `<!-- anomaly-sig:${sig} -->`,
+              ].join("\n"),
+            });
+          }
+
+          if (Array.isArray(status.alert_doc_errors) && status.alert_doc_errors.length > 0) {
+            const sig = crypto
+              .createHash("sha256")
+              .update(status.alert_doc_errors.map((d) => `${d.id}:${d.reason}`).sort().join("\n"))
+              .digest("hex")
+              .slice(0, 12);
+            items.push({
+              marker: `doc-err-sig:${sig}`,
+              title: `[Docs] Official doc fetch failed >= 3 consecutive days (${status.alert_doc_errors.length}) [${sig}]`,
+              body: [
+                "One or more official documentation pages could not be fetched for at least 3 consecutive days.",
+                "",
+                ...status.alert_doc_errors.map((d) => `- \`${d.id}\` (${d.consecutive_days} days): ${d.reason} (${d.url})`),
+                "",
+                `<!-- doc-err-sig:${sig} -->`,
+              ].join("\n"),
+            });
+          }
+
+          if (Array.isArray(status.doc_changes) && status.doc_changes.length > 0) {
+            for (const ch of status.doc_changes) {
+              const sig = ch.current_sha256.slice(0, 12);
+              items.push({
+                marker: `doc-sha:${ch.id}:${sig}`,
+                title: `[Docs] Official crawler doc changed: ${ch.id} [${sig}]`,
+                body: [
+                  `Normalized text hash changed for ${ch.url}.`,
+                  "",
+                  `- Previous SHA-256: \`${ch.previous_sha256}\` (${ch.previous_length} chars)`,
+                  `- Current SHA-256: \`${ch.current_sha256}\` (${ch.current_length} chars)`,
+                  "",
+                  "Please run `npm run verify:quotes` and review whether `data/bots.json` needs an updated verbatim quote.",
+                  "",
+                  `<!-- doc-sha:${ch.id}:${sig} -->`,
+                ].join("\n"),
+              });
+            }
+          }
+
+          if (items.length === 0) {
+            console.log("No 3-day failures or doc changes to report.");
+            process.exit(0);
+          }
+
+          const existingRaw = execFileSync(
+            "gh",
+            ["issue", "list", "--state", "open", "--limit", "100", "--json", "title,body"],
+            { encoding: "utf8" }
+          );
+          const existing = JSON.parse(existingRaw);
+
+          for (const item of items) {
+            const dup = existing.some(
+              (iss) => (iss.body || "").includes(item.marker) || (iss.title || "") === item.title
+            );
+            if (dup) {
+              console.log(`Skipping duplicate issue for ${item.marker}`);
+              continue;
+            }
+            execFileSync("gh", ["issue", "create", "--title", item.title, "--body", item.body], {
+              stdio: "inherit",
+            });
+          }
+          EOF

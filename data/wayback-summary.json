@@ -1,0 +1,50 @@
+{
+  "updated_at": "2026-12-23T03:57:20Z",
+  "policy": "Serial requests only, >= 10.5s minimum interval, raw bytes cached under .cache/wayback/, max 1 gentle retry, zero concurrency.",
+  "feeds": {
+    "openai-chatgpt-user": {
+      "source_url": "https://openai.com/chatgpt-user.json",
+      "from": "202401",
+      "cdx_unique_digests": null,
+      "fetched_snapshots": 0,
+      "remaining_snapshots": null,
+      "first_seen_timestamp": null,
+      "last_seen_timestamp": null,
+      "status": "rate_limited",
+      "error": "HTTP 429 Too Many Requests from web.archive.org (both CDX query and direct 20241105id_ snapshot request returned 429 without Retry-After header)."
+    },
+    "openai-gptbot": {
+      "source_url": "https://openai.com/gptbot.json",
+      "from": "202310",
+      "cdx_unique_digests": null,
+      "fetched_snapshots": 0,
+      "remaining_snapshots": null,
+      "first_seen_timestamp": null,
+      "last_seen_timestamp": null,
+      "status": "rate_limited",
+      "error": "HTTP 429 Too Many Requests from web.archive.org CDX API."
+    },
+    "openai-searchbot": {
+      "source_url": "https://openai.com/searchbot.json",
+      "from": "202411",
+      "cdx_unique_digests": null,
+      "fetched_snapshots": 0,
+      "remaining_snapshots": null,
+      "first_seen_timestamp": null,
+      "last_seen_timestamp": null,
+      "status": "rate_limited",
+      "error": "HTTP 429 Too Many Requests from web.archive.org CDX API."
+    },
+    "google-special-crawlers": {
+      "source_url": "https://developers.google.com/static/search/apis/ipranges/special-crawlers.json",
+      "from": "202304",
+      "cdx_unique_digests": null,
+      "fetched_snapshots": 0,
+      "remaining_snapshots": null,
+      "first_seen_timestamp": null,
+      "last_seen_timestamp": null,
+      "status": "rate_limited",
+      "error": "HTTP 429 Too Many Requests from web.archive.org CDX API."
+    }
+  }
+}

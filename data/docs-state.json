@@ -1,0 +1,104 @@
+{
+  "openai-bots": {
+    "url": "https://developers.openai.com/api/docs/bots",
+    "sha256": "f3aaf8890be129be4313a08fa7f3c0dd4ca935e5553a5a7dd201ec1c76a7a182",
+    "length": 4124,
+    "last_changed_at": "2026-12-23T04:16:20.437Z"
+  },
+  "anthropic-crawlers": {
+    "url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+    "sha256": "9a9321e76da46362e11c08610728f9e12ce3022190203ab191d9bbb7883417da",
+    "length": 5416,
+    "last_changed_at": "2026-12-23T03:59:16.280Z"
+  },
+  "perplexity-crawlers": {
+    "url": "https://docs.perplexity.ai/docs/resources/perplexity-crawlers",
+    "sha256": "9e26de61bcf151ca1e8c35f335e118b50f76b7a817bfda385ea9f13c228ed1c1",
+    "length": 4688,
+    "last_changed_at": "2026-12-23T03:59:16.280Z"
+  },
+  "google-overview": {
+    "url": "https://developers.google.com/crawling/docs/crawlers-fetchers/overview-google-crawlers?hl=en",
+    "sha256": "c187c456013d7b5254098e624b11c23f39ef2179d897e2f84110af006d89c490",
+    "length": 6779,
+    "last_changed_at": "2026-12-23T04:16:20.437Z"
+  },
+  "google-common": {
+    "url": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers?hl=en",
+    "sha256": "ee5e33d8796e6b1ebf3bf0bfcf0a9f4aa940ad1fb93936a3cb06161ba20bd91c",
+    "length": 7780,
+    "last_changed_at": "2026-12-23T04:16:20.437Z"
+  },
+  "google-special": {
+    "url": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-special-case-crawlers?hl=en",
+    "sha256": "d5446e04562703f5c078fc238dd600bf6a6aa6135a84c42904835acf01652d2e",
+    "length": 8935,
+    "last_changed_at": "2026-12-23T04:16:20.437Z"
+  },
+  "google-user-fetchers": {
+    "url": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers?hl=en",
+    "sha256": "a59646c00021e5f7e763fcb02a43134f1e71c1117916679dd7a901f8a83a573c",
+    "length": 8135,
+    "last_changed_at": "2026-12-23T04:16:20.437Z"
+  },
+  "bing-crawlers": {
+    "url": "https://www.bing.com/webmasters/help/which-crawlers-does-bing-use-8c184ec0",
+    "sha256": "3cf38aea9d772507fee4e468fb5f60f755c9ceaf5b314f7ad3356441edeb4993",
+    "length": 41,
+    "last_changed_at": "2026-12-23T03:59:16.280Z"
+  },
+  "apple-applebot": {
+    "url": "https://support.apple.com/en-us/119829",
+    "sha256": "760bb6d87e5f8ab06006ea6ce4036bb835e448041535042fde56bf5961821c62",
+    "length": 10358,
+    "last_changed_at": "2026-12-23T03:59:16.280Z"
+  },
+  "ddg-duckassistbot": {
+    "url": "https://duckduckgo.com/duckduckgo-help-pages/results/duckassistbot",
+    "sha256": "cac460241b15d0c7d7fc13a1f8408e4e06fe1fa4ad226f3d504ff38429803fff",
+    "length": 1148,
+    "last_changed_at": "2026-12-23T03:59:16.280Z"
+  },
+  "ddg-duckduckbot": {
+    "url": "https://duckduckgo.com/duckduckgo-help-pages/results/duckduckbot",
+    "sha256": "51194a997c58e7c5edc73adc3eb7bfccda014ab3ae7ed0a8cda3485ebf1ef84e",
+    "length": 619,
+    "last_changed_at": "2026-12-23T03:59:16.280Z"
+  },
+  "meta-crawlers": {
+    "url": "https://developers.facebook.com/documentation/sharing/webmasters/web-crawlers",
+    "sha256": "4a3d06dfb0ecdcd3dea07fcea6609cad3e7e28bfbf8404d7176e8688a88d9d19",
+    "length": 5623,
+    "last_changed_at": "2026-12-23T03:59:16.280Z"
+  },
+  "commoncrawl-ccbot": {
+    "url": "https://commoncrawl.org/ccbot",
+    "sha256": "96f53584129b501c895167ac0dae23eff460d220f5a9d4133cd4c07fe54b26a4",
+    "length": 389,
+    "last_changed_at": "2026-12-23T03:59:16.280Z"
+  },
+  "mistral-robots": {
+    "url": "https://docs.mistral.ai/robots",
+    "sha256": "2a1c358ccaf016e05c1af1a912e1a8f3150b14aaf09dcc266276a5527a96ae4c",
+    "length": 1982,
+    "last_changed_at": "2026-12-23T03:59:16.280Z"
+  },
+  "amazon-amazonbot": {
+    "url": "https://developer.amazon.com/docs/amazonbot/amazonbot",
+    "sha256": "f43db179dd411eb4aad8446b7dfad4dbb56a3e8f095640b80cfd43addf843bc7",
+    "length": 3642,
+    "last_changed_at": "2026-12-23T03:59:16.280Z"
+  },
+  "you-youbot": {
+    "url": "https://you.com/docs/youbot",
+    "sha256": "5ac4293d49f8157e176b4e24907659dab231bddc7a96d45529640b5c499f4001",
+    "length": 5053,
+    "last_changed_at": "2026-12-23T03:59:16.280Z"
+  },
+  "bytedance-toutiao": {
+    "url": "https://zhanzhang.toutiao.com/",
+    "sha256": "b0ba5b69b5f96f146d1d470c9cfdbcd18ee8e7246a8e6483020e8d55a20d8f09",
+    "length": 17,
+    "last_changed_at": "2026-12-23T03:59:16.280Z"
+  }
+}

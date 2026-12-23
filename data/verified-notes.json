@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "notes": [
+    {
+      "id": "anthropic-training-signal-2026-10-30",
+      "date": "2026-10-30",
+      "vendor": "Anthropic",
+      "title": "Anthropic began recognizing a machine-readable AI training preference signal",
+      "title_zh": "Anthropic 自 2026-10-30 起开始识别机器可读的 AI 训练偏好信号",
+      "source_url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+      "quote": "As of October 30, 2026, Anthropic has begun recognizing a machine-readable signal that lets website owners express a preference about whether their content may be used to train AI models."
+    },
+    {
+      "id": "google-gemininotebook-former-name",
+      "date": "2026-08",
+      "vendor": "Google",
+      "title": "Google-GeminiNotebook replaced former agent Google-NotebookLM (supported until August 2026)",
+      "title_zh": "Google-GeminiNotebook 接替旧标识 Google-NotebookLM（旧标识支持至 2026 年 8 月）",
+      "source_url": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers?hl=en",
+      "quote": "Former agent (supported until August 2026) Google-NotebookLM"
+    }
+  ]
+}

@@ -1,0 +1,359 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://github.com/A7s-AI/ai-crawler-changelog/feed.xml</id>
+  <title>AI Crawler Changelog</title>
+  <subtitle>Daily verified changes to official AI crawler IP range lists.</subtitle>
+  <link rel="self" type="application/atom+xml" href="https://github.com/A7s-AI/ai-crawler-changelog/feed.xml"/>
+  <link rel="alternate" href="https://github.com/A7s-AI/ai-crawler-changelog"/>
+  <updated>2026-12-23T04:12:51.785Z</updated>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:google-common-crawlers:2026-12-23:2026-12-22T15:55:40.000000</id>
+    <title>Google Common Crawlers: baseline 5,088 IPv4 IPs (317 prefixes)</title>
+    <link rel="alternate" href="https://developers.google.com/static/crawling/ipranges/common-crawlers.json"/>
+    <updated>2026-12-23T04:12:51.785Z</updated>
+    <summary type="text">Date: 2026-12-23 (official_live) | Prefixes: 317 (0) | IPv4 addresses: 5,088 (0) | Added: 0, Removed: 0 | Source: https://developers.google.com/static/crawling/ipranges/common-crawlers.json</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:google-user-triggered-agents:2026-12-23:2026-12-22T15:55:40.000000</id>
+    <title>Google User-Triggered Agents (Google-Agent): baseline 70,016 IPv4 IPs (20 prefixes)</title>
+    <link rel="alternate" href="https://developers.google.com/static/crawling/ipranges/user-triggered-agents.json"/>
+    <updated>2026-12-23T04:12:51.785Z</updated>
+    <summary type="text">Date: 2026-12-23 (official_live) | Prefixes: 20 (0) | IPv4 addresses: 70,016 (0) | Added: 0, Removed: 0 | Source: https://developers.google.com/static/crawling/ipranges/user-triggered-agents.json</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:microsoft-bingbot:2026-12-23:2024-01-03T10:00:00.121331</id>
+    <title>Microsoft Bingbot: baseline 4,752 IPv4 IPs (29 prefixes)</title>
+    <link rel="alternate" href="https://www.bing.com/toolbox/bingbot.json"/>
+    <updated>2026-12-23T04:00:25.781Z</updated>
+    <summary type="text">Date: 2026-12-23 (official_live) | Prefixes: 29 (0) | IPv4 addresses: 4,752 (0) | Added: 0, Removed: 0 | Source: https://www.bing.com/toolbox/bingbot.json</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:anthropic-claude:2026-12-23:2026-12-19T23:26:35Z</id>
+    <title>Anthropic Claude Crawlers: baseline 1,069 IPv4 IPs (15 prefixes)</title>
+    <link rel="alternate" href="https://claude.com/crawling/bots.json"/>
+    <updated>2026-12-23T03:59:16.280Z</updated>
+    <summary type="text">Date: 2026-12-23 (official_live) | Prefixes: 15 (0) | IPv4 addresses: 1,069 (0) | Added: 0, Removed: 0 | Source: https://claude.com/crawling/bots.json</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:apple-applebot:2026-12-23:2026-09-15T10:00:00.000000</id>
+    <title>Apple Applebot: baseline 4,752 IPv4 IPs (24 prefixes)</title>
+    <link rel="alternate" href="https://search.developer.apple.com/applebot.json"/>
+    <updated>2026-12-23T03:59:16.280Z</updated>
+    <summary type="text">Date: 2026-12-23 (official_live) | Prefixes: 24 (0) | IPv4 addresses: 4,752 (0) | Added: 0, Removed: 0 | Source: https://search.developer.apple.com/applebot.json</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:commoncrawl-ccbot:2026-12-23:2026-08-11T13:40:00Z</id>
+    <title>Common Crawl CCBot: baseline 28 IPv4 IPs (5 prefixes)</title>
+    <link rel="alternate" href="https://index.commoncrawl.org/ccbot.json"/>
+    <updated>2026-12-23T03:59:16.280Z</updated>
+    <summary type="text">Date: 2026-12-23 (official_live) | Prefixes: 5 (0) | IPv4 addresses: 28 (0) | Added: 0, Removed: 0 | Source: https://index.commoncrawl.org/ccbot.json</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:duckduckgo-duckassistbot:2026-12-23:2026-09-01T12:44:58.000000</id>
+    <title>DuckDuckGo DuckAssistBot: baseline 486 IPv4 IPs (486 prefixes)</title>
+    <link rel="alternate" href="https://duckduckgo.com/duckassistbot.json"/>
+    <updated>2026-12-23T03:59:16.280Z</updated>
+    <summary type="text">Date: 2026-12-23 (official_live) | Prefixes: 486 (0) | IPv4 addresses: 486 (0) | Added: 0, Removed: 0 | Source: https://duckduckgo.com/duckassistbot.json</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:duckduckgo-duckduckbot:2026-12-23:2026-09-01T12:44:58.000000</id>
+    <title>DuckDuckGo DuckDuckBot: baseline 486 IPv4 IPs (486 prefixes)</title>
+    <link rel="alternate" href="https://duckduckgo.com/duckduckbot.json"/>
+    <updated>2026-12-23T03:59:16.280Z</updated>
+    <summary type="text">Date: 2026-12-23 (official_live) | Prefixes: 486 (0) | IPv4 addresses: 486 (0) | Added: 0, Removed: 0 | Source: https://duckduckgo.com/duckduckbot.json</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:google-special-crawlers:2026-12-23:2026-12-22T15:55:40.000000</id>
+    <title>Google Special-Case Crawlers: baseline 4,352 IPv4 IPs (272 prefixes)</title>
+    <link rel="alternate" href="https://developers.google.com/static/crawling/ipranges/special-crawlers.json"/>
+    <updated>2026-12-23T03:59:16.280Z</updated>
+    <summary type="text">Date: 2026-12-23 (official_live) | Prefixes: 272 (0) | IPv4 addresses: 4,352 (0) | Added: 0, Removed: 0 | Source: https://developers.google.com/static/crawling/ipranges/special-crawlers.json</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:google-user-triggered-fetchers:2026-12-23:2026-12-22T15:55:40.000000</id>
+    <title>Google User-Triggered Fetchers: baseline 17,536 IPv4 IPs (1096 prefixes)</title>
+    <link rel="alternate" href="https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json"/>
+    <updated>2026-12-23T03:59:16.280Z</updated>
+    <summary type="text">Date: 2026-12-23 (official_live) | Prefixes: 1096 (0) | IPv4 addresses: 17,536 (0) | Added: 0, Removed: 0 | Source: https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:google-user-triggered-fetchers-google:2026-12-23:2026-12-22T15:55:40.000000</id>
+    <title>Google User-Triggered Fetchers (Google): baseline 8,064 IPv4 IPs (504 prefixes)</title>
+    <link rel="alternate" href="https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers-google.json"/>
+    <updated>2026-12-23T03:59:16.280Z</updated>
+    <summary type="text">Date: 2026-12-23 (official_live) | Prefixes: 504 (0) | IPv4 addresses: 8,064 (0) | Added: 0, Removed: 0 | Source: https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers-google.json</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:mistral-index:2026-12-23:2026-04-19T12:00:00.000000</id>
+    <title>MistralAI-Index: baseline 2 IPv4 IPs (2 prefixes)</title>
+    <link rel="alternate" href="https://mistral.ai/mistralai-index-ips.json"/>
+    <updated>2026-12-23T03:59:16.280Z</updated>
+    <summary type="text">Date: 2026-12-23 (official_live) | Prefixes: 2 (0) | IPv4 addresses: 2 (0) | Added: 0, Removed: 0 | Source: https://mistral.ai/mistralai-index-ips.json</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:mistral-user:2026-12-23:2025-02-19T12:00:00.000000</id>
+    <title>MistralAI-User: baseline 4 IPv4 IPs (4 prefixes)</title>
+    <link rel="alternate" href="https://mistral.ai/mistralai-user-ips.json"/>
+    <updated>2026-12-23T03:59:16.280Z</updated>
+    <summary type="text">Date: 2026-12-23 (official_live) | Prefixes: 4 (0) | IPv4 addresses: 4 (0) | Added: 0, Removed: 0 | Source: https://mistral.ai/mistralai-user-ips.json</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:openai-chatgpt-user:2026-12-23:2026-12-11T00:04:35.257489</id>
+    <title>OpenAI ChatGPT-User: baseline 71,344 IPv4 IPs (364 prefixes)</title>
+    <link rel="alternate" href="https://openai.com/chatgpt-user.json"/>
+    <updated>2026-12-23T03:59:16.280Z</updated>
+    <summary type="text">Date: 2026-12-23 (official_live) | Prefixes: 364 (0) | IPv4 addresses: 71,344 (0) | Added: 0, Removed: 0 | Source: https://openai.com/chatgpt-user.json</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:openai-gptbot:2026-12-23:2026-09-22T02:00:07.000000</id>
+    <title>OpenAI GPTBot: baseline 2,704 IPv4 IPs (18 prefixes)</title>
+    <link rel="alternate" href="https://openai.com/gptbot.json"/>
+    <updated>2026-12-23T03:59:16.280Z</updated>
+    <summary type="text">Date: 2026-12-23 (official_live) | Prefixes: 18 (0) | IPv4 addresses: 2,704 (0) | Added: 0, Removed: 0 | Source: https://openai.com/gptbot.json</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:openai-searchbot:2026-12-23:2026-01-02T11:00:00.000000</id>
+    <title>OpenAI OAI-SearchBot: baseline 2,560 IPv4 IPs (39 prefixes)</title>
+    <link rel="alternate" href="https://openai.com/searchbot.json"/>
+    <updated>2026-12-23T03:59:16.280Z</updated>
+    <summary type="text">Date: 2026-12-23 (official_live) | Prefixes: 39 (0) | IPv4 addresses: 2,560 (0) | Added: 0, Removed: 0 | Source: https://openai.com/searchbot.json</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:perplexity-bot:2026-12-23:2026-11-18T16:30:18.000000</id>
+    <title>PerplexityBot: baseline 21 IPv4 IPs (21 prefixes)</title>
+    <link rel="alternate" href="https://www.perplexity.com/perplexitybot.json"/>
+    <updated>2026-12-23T03:59:16.280Z</updated>
+    <summary type="text">Date: 2026-12-23 (official_live) | Prefixes: 21 (0) | IPv4 addresses: 21 (0) | Added: 0, Removed: 0 | Source: https://www.perplexity.com/perplexitybot.json</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:perplexity-user:2026-12-23:2026-10-28T16:48:51.000000</id>
+    <title>Perplexity-User: baseline 10 IPv4 IPs (10 prefixes)</title>
+    <link rel="alternate" href="https://www.perplexity.com/perplexity-user.json"/>
+    <updated>2026-12-23T03:59:16.280Z</updated>
+    <summary type="text">Date: 2026-12-23 (official_live) | Prefixes: 10 (0) | IPv4 addresses: 10 (0) | Added: 0, Removed: 0 | Source: https://www.perplexity.com/perplexity-user.json</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:openai-combined-ipv4:2026-12-11:8f20c450e2e32bb612fd65d3946b678957f7e294</id>
+    <title>OpenAI Combined (IPv4): -32 IPv4 IPs (+0/-2 prefixes)</title>
+    <link rel="alternate" href="https://github.com/lord-alfred/ipranges"/>
+    <updated>2026-12-11T10:08:41Z</updated>
+    <summary type="text">Date: 2026-12-11 (source_first_seen) | Prefixes: 415 (-2) | IPv4 addresses: 75,840 (-32) | Added: 0, Removed: 2 | Source: https://github.com/lord-alfred/ipranges</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:openai-combined-ipv4:2026-12-04:3c915faeeeba0a12622581390282491d5bee003c</id>
+    <title>OpenAI Combined (IPv4): -16 IPv4 IPs (+0/-1 prefixes)</title>
+    <link rel="alternate" href="https://github.com/lord-alfred/ipranges"/>
+    <updated>2026-12-04T10:14:50Z</updated>
+    <summary type="text">Date: 2026-12-04 (source_first_seen) | Prefixes: 417 (-1) | IPv4 addresses: 75,872 (-16) | Added: 0, Removed: 1 | Source: https://github.com/lord-alfred/ipranges</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:openai-combined-ipv4:2026-11-25:c4b388a9d765bfe9e0b69ee64f0d89de3020e9c2</id>
+    <title>OpenAI Combined (IPv4): +2,064 IPv4 IPs (+129/-0 prefixes)</title>
+    <link rel="alternate" href="https://github.com/lord-alfred/ipranges"/>
+    <updated>2026-11-25T14:12:08Z</updated>
+    <summary type="text">Date: 2026-11-25 (source_first_seen) | Prefixes: 418 (+129) | IPv4 addresses: 75,888 (+2,064) | Added: 129, Removed: 0 | Source: https://github.com/lord-alfred/ipranges</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:openai-combined-ipv4:2026-11-25:f7ed0c88676e8db0981ffa1c57ba43166cf98b58</id>
+    <title>OpenAI Combined (IPv4): +16 IPv4 IPs (+1/-0 prefixes)</title>
+    <link rel="alternate" href="https://github.com/lord-alfred/ipranges"/>
+    <updated>2026-11-25T00:35:35Z</updated>
+    <summary type="text">Date: 2026-11-25 (source_first_seen) | Prefixes: 289 (+1) | IPv4 addresses: 73,824 (+16) | Added: 1, Removed: 0 | Source: https://github.com/lord-alfred/ipranges</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:openai-combined-ipv4:2026-11-06:c17413c44a68d448ed7f83a5d9a39c6bd3c7ed9b</id>
+    <title>OpenAI Combined (IPv4): +32 IPv4 IPs (+2/-0 prefixes)</title>
+    <link rel="alternate" href="https://github.com/lord-alfred/ipranges"/>
+    <updated>2026-11-06T21:28:19Z</updated>
+    <summary type="text">Date: 2026-11-06 (source_first_seen) | Prefixes: 288 (+2) | IPv4 addresses: 73,808 (+32) | Added: 2, Removed: 0 | Source: https://github.com/lord-alfred/ipranges</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:openai-combined-ipv4:2026-10-27:29d0aa6d0b4c07ebe1f76fb2f2ba0cdf26f78b66</id>
+    <title>OpenAI Combined (IPv4): +16 IPv4 IPs (+1/-0 prefixes)</title>
+    <link rel="alternate" href="https://github.com/lord-alfred/ipranges"/>
+    <updated>2026-10-27T20:38:55Z</updated>
+    <summary type="text">Date: 2026-10-27 (source_first_seen) | Prefixes: 286 (+1) | IPv4 addresses: 73,776 (+16) | Added: 1, Removed: 0 | Source: https://github.com/lord-alfred/ipranges</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:openai-combined-ipv4:2026-10-20:c88c0041ddbf6ed3b9dc427303f9aaa2265d6cd5</id>
+    <title>OpenAI Combined (IPv4): +32,768 IPv4 IPs (+1/-1 prefixes)</title>
+    <link rel="alternate" href="https://github.com/lord-alfred/ipranges"/>
+    <updated>2026-10-20T19:59:42Z</updated>
+    <summary type="text">Date: 2026-10-20 (source_first_seen) | Prefixes: 285 (0) | IPv4 addresses: 73,760 (+32,768) | Added: 1, Removed: 1 | Source: https://github.com/lord-alfred/ipranges</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:openai-combined-ipv4:2026-10-07:0b88ab65555553f2b7c1b2b10b67e45d37adf781</id>
+    <title>OpenAI Combined (IPv4): -16 IPv4 IPs (+0/-1 prefixes)</title>
+    <link rel="alternate" href="https://github.com/lord-alfred/ipranges"/>
+    <updated>2026-10-07T21:15:31Z</updated>
+    <summary type="text">Date: 2026-10-07 (source_first_seen) | Prefixes: 285 (-1) | IPv4 addresses: 40,992 (-16) | Added: 0, Removed: 1 | Source: https://github.com/lord-alfred/ipranges</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:openai-combined-ipv4:2026-10-06:bbc0ce5e5f61c393a46776a346bb1add3978b9e6</id>
+    <title>OpenAI Combined (IPv4): +80 IPv4 IPs (+5/-0 prefixes)</title>
+    <link rel="alternate" href="https://github.com/lord-alfred/ipranges"/>
+    <updated>2026-10-06T23:47:08Z</updated>
+    <summary type="text">Date: 2026-10-06 (source_first_seen) | Prefixes: 286 (+5) | IPv4 addresses: 41,008 (+80) | Added: 5, Removed: 0 | Source: https://github.com/lord-alfred/ipranges</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:openai-combined-ipv4:2026-09-25:ee8834ed7100f86ccd3bea135696e4813f4f4150</id>
+    <title>OpenAI Combined (IPv4): +16 IPv4 IPs (+1/-0 prefixes)</title>
+    <link rel="alternate" href="https://github.com/lord-alfred/ipranges"/>
+    <updated>2026-09-25T20:01:04Z</updated>
+    <summary type="text">Date: 2026-09-25 (source_first_seen) | Prefixes: 281 (+1) | IPv4 addresses: 40,928 (+16) | Added: 1, Removed: 0 | Source: https://github.com/lord-alfred/ipranges</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:openai-combined-ipv4:2026-09-22:4ffcf0c2ab59e2f333cb756d891acca3358dbd04</id>
+    <title>OpenAI Combined (IPv4): -704 IPv4 IPs (+4/-3 prefixes)</title>
+    <link rel="alternate" href="https://github.com/lord-alfred/ipranges"/>
+    <updated>2026-09-22T19:44:07Z</updated>
+    <summary type="text">Date: 2026-09-22 (source_first_seen) | Prefixes: 280 (+1) | IPv4 addresses: 40,912 (-704) | Added: 4, Removed: 3 | Source: https://github.com/lord-alfred/ipranges</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:openai-combined-ipv4:2026-09-21:34dec816c64df78f4479a383a85798b5687ecf2d</id>
+    <title>OpenAI Combined (IPv4): +96 IPv4 IPs (+6/-0 prefixes)</title>
+    <link rel="alternate" href="https://github.com/lord-alfred/ipranges"/>
+    <updated>2026-09-21T20:25:51Z</updated>
+    <summary type="text">Date: 2026-09-21 (source_first_seen) | Prefixes: 279 (+6) | IPv4 addresses: 41,616 (+96) | Added: 6, Removed: 0 | Source: https://github.com/lord-alfred/ipranges</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:openai-combined-ipv4:2026-09-18:8c9d609ec09aebfcae3283da2e005f6a2c887f6a</id>
+    <title>OpenAI Combined (IPv4): +32 IPv4 IPs (+2/-0 prefixes)</title>
+    <link rel="alternate" href="https://github.com/lord-alfred/ipranges"/>
+    <updated>2026-09-18T04:35:26Z</updated>
+    <summary type="text">Date: 2026-09-18 (source_first_seen) | Prefixes: 273 (+2) | IPv4 addresses: 41,520 (+32) | Added: 2, Removed: 0 | Source: https://github.com/lord-alfred/ipranges</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:openai-combined-ipv4:2026-09-17:1eafbe78f9e8c777e43a3e708e1d4ed165eddaba</id>
+    <title>OpenAI Combined (IPv4): +64 IPv4 IPs (+4/-0 prefixes)</title>
+    <link rel="alternate" href="https://github.com/lord-alfred/ipranges"/>
+    <updated>2026-09-17T13:23:42Z</updated>
+    <summary type="text">Date: 2026-09-17 (source_first_seen) | Prefixes: 271 (+4) | IPv4 addresses: 41,488 (+64) | Added: 4, Removed: 0 | Source: https://github.com/lord-alfred/ipranges</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:openai-combined-ipv4:2026-09-11:254ae145ef7978a3e3d89247291b816923a65490</id>
+    <title>OpenAI Combined (IPv4): +80 IPv4 IPs (+5/-0 prefixes)</title>
+    <link rel="alternate" href="https://github.com/lord-alfred/ipranges"/>
+    <updated>2026-09-11T19:09:24Z</updated>
+    <summary type="text">Date: 2026-09-11 (source_first_seen) | Prefixes: 267 (+5) | IPv4 addresses: 41,424 (+80) | Added: 5, Removed: 0 | Source: https://github.com/lord-alfred/ipranges</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:openai-combined-ipv4:2026-09-10:43e1febdb4aad69138e7c2a29cea56d693e82e9b</id>
+    <title>OpenAI Combined (IPv4): +64 IPv4 IPs (+4/-0 prefixes)</title>
+    <link rel="alternate" href="https://github.com/lord-alfred/ipranges"/>
+    <updated>2026-09-10T22:31:27Z</updated>
+    <summary type="text">Date: 2026-09-10 (source_first_seen) | Prefixes: 262 (+4) | IPv4 addresses: 41,344 (+64) | Added: 4, Removed: 0 | Source: https://github.com/lord-alfred/ipranges</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:openai-combined-ipv4:2026-09-09:89d668c70f871941f782ae2e10bbc00124c541fe</id>
+    <title>OpenAI Combined (IPv4): +16 IPv4 IPs (+1/-0 prefixes)</title>
+    <link rel="alternate" href="https://github.com/lord-alfred/ipranges"/>
+    <updated>2026-09-09T04:33:22Z</updated>
+    <summary type="text">Date: 2026-09-09 (source_first_seen) | Prefixes: 258 (+1) | IPv4 addresses: 41,280 (+16) | Added: 1, Removed: 0 | Source: https://github.com/lord-alfred/ipranges</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:openai-combined-ipv4:2026-09-04:5a67e4bf4bd9b8ef1dcbef44868337e22182d2c0</id>
+    <title>OpenAI Combined (IPv4): +48 IPv4 IPs (+4/-1 prefixes)</title>
+    <link rel="alternate" href="https://github.com/lord-alfred/ipranges"/>
+    <updated>2026-09-04T18:59:23Z</updated>
+    <summary type="text">Date: 2026-09-04 (source_first_seen) | Prefixes: 257 (+3) | IPv4 addresses: 41,264 (+48) | Added: 4, Removed: 1 | Source: https://github.com/lord-alfred/ipranges</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:openai-combined-ipv4:2026-08-14:4b0c83bbb800327c1bb45381f584eb9f66c446e2</id>
+    <title>OpenAI Combined (IPv4): -80 IPv4 IPs (+0/-5 prefixes)</title>
+    <link rel="alternate" href="https://github.com/lord-alfred/ipranges"/>
+    <updated>2026-08-14T20:40:40Z</updated>
+    <summary type="text">Date: 2026-08-14 (source_first_seen) | Prefixes: 254 (-5) | IPv4 addresses: 41,216 (-80) | Added: 0, Removed: 5 | Source: https://github.com/lord-alfred/ipranges</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:openai-combined-ipv4:2026-08-14:9ba69d57e8f1d4e9734aee0e9a28380522e5856e</id>
+    <title>OpenAI Combined (IPv4): -176 IPv4 IPs (+0/-11 prefixes)</title>
+    <link rel="alternate" href="https://github.com/lord-alfred/ipranges"/>
+    <updated>2026-08-14T02:44:11Z</updated>
+    <summary type="text">Date: 2026-08-14 (source_first_seen) | Prefixes: 259 (-11) | IPv4 addresses: 41,296 (-176) | Added: 0, Removed: 11 | Source: https://github.com/lord-alfred/ipranges</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:openai-combined-ipv4:2026-08-13:e394f6aa84f1b392509ad18a2cd6cbbc51309e38</id>
+    <title>OpenAI Combined (IPv4): -96 IPv4 IPs (+0/-6 prefixes)</title>
+    <link rel="alternate" href="https://github.com/lord-alfred/ipranges"/>
+    <updated>2026-08-13T20:57:38Z</updated>
+    <summary type="text">Date: 2026-08-13 (source_first_seen) | Prefixes: 270 (-6) | IPv4 addresses: 41,472 (-96) | Added: 0, Removed: 6 | Source: https://github.com/lord-alfred/ipranges</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:openai-combined-ipv4:2026-08-13:b49bb0630841cffb27dd0aa3efad499ccbf10b2b</id>
+    <title>OpenAI Combined (IPv4): -192 IPv4 IPs (+0/-12 prefixes)</title>
+    <link rel="alternate" href="https://github.com/lord-alfred/ipranges"/>
+    <updated>2026-08-13T02:41:25Z</updated>
+    <summary type="text">Date: 2026-08-13 (source_first_seen) | Prefixes: 276 (-12) | IPv4 addresses: 41,568 (-192) | Added: 0, Removed: 12 | Source: https://github.com/lord-alfred/ipranges</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:openai-combined-ipv4:2026-08-12:4e64bac9f0fb03e6a44b36f9b58da01970aabf59</id>
+    <title>OpenAI Combined (IPv4): -96 IPv4 IPs (+0/-6 prefixes)</title>
+    <link rel="alternate" href="https://github.com/lord-alfred/ipranges"/>
+    <updated>2026-08-12T20:59:03Z</updated>
+    <summary type="text">Date: 2026-08-12 (source_first_seen) | Prefixes: 288 (-6) | IPv4 addresses: 41,760 (-96) | Added: 0, Removed: 6 | Source: https://github.com/lord-alfred/ipranges</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:openai-combined-ipv4:2026-08-12:55e20a1da785cbaaafa0fa4ddb7cfe9e412102c7</id>
+    <title>OpenAI Combined (IPv4): -192 IPv4 IPs (+0/-12 prefixes)</title>
+    <link rel="alternate" href="https://github.com/lord-alfred/ipranges"/>
+    <updated>2026-08-12T02:39:20Z</updated>
+    <summary type="text">Date: 2026-08-12 (source_first_seen) | Prefixes: 294 (-12) | IPv4 addresses: 41,856 (-192) | Added: 0, Removed: 12 | Source: https://github.com/lord-alfred/ipranges</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:openai-combined-ipv4:2026-08-10:ea7884a46976671e072a9418f87786e57316677f</id>
+    <title>OpenAI Combined (IPv4): -32 IPv4 IPs (+0/-2 prefixes)</title>
+    <link rel="alternate" href="https://github.com/lord-alfred/ipranges"/>
+    <updated>2026-08-10T20:57:11Z</updated>
+    <summary type="text">Date: 2026-08-10 (source_first_seen) | Prefixes: 306 (-2) | IPv4 addresses: 42,048 (-32) | Added: 0, Removed: 2 | Source: https://github.com/lord-alfred/ipranges</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:openai-combined-ipv4:2026-08-07:456defe99371e7874964c0b46ae90f431dbe53af</id>
+    <title>OpenAI Combined (IPv4): -96 IPv4 IPs (+3/-9 prefixes)</title>
+    <link rel="alternate" href="https://github.com/lord-alfred/ipranges"/>
+    <updated>2026-08-07T05:49:23Z</updated>
+    <summary type="text">Date: 2026-08-07 (source_first_seen) | Prefixes: 308 (-6) | IPv4 addresses: 42,080 (-96) | Added: 3, Removed: 9 | Source: https://github.com/lord-alfred/ipranges</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:openai-combined-ipv4:2026-08-07:e4e84cbc7d3b03ad705c0bac44b3501906316c79</id>
+    <title>OpenAI Combined (IPv4): -48 IPv4 IPs (+1/-4 prefixes)</title>
+    <link rel="alternate" href="https://github.com/lord-alfred/ipranges"/>
+    <updated>2026-08-07T00:56:19Z</updated>
+    <summary type="text">Date: 2026-08-07 (source_first_seen) | Prefixes: 314 (-3) | IPv4 addresses: 42,176 (-48) | Added: 1, Removed: 4 | Source: https://github.com/lord-alfred/ipranges</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:openai-combined-ipv4:2026-08-06:e23188a7d26c97bbed9e356222b50ca0078fe842</id>
+    <title>OpenAI Combined (IPv4): -160 IPv4 IPs (+0/-10 prefixes)</title>
+    <link rel="alternate" href="https://github.com/lord-alfred/ipranges"/>
+    <updated>2026-08-06T03:31:17Z</updated>
+    <summary type="text">Date: 2026-08-06 (source_first_seen) | Prefixes: 317 (-10) | IPv4 addresses: 42,224 (-160) | Added: 0, Removed: 10 | Source: https://github.com/lord-alfred/ipranges</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:openai-combined-ipv4:2026-08-05:9bab59f7b6200dacca5ef7acfeb0b95cbe4c89d6</id>
+    <title>OpenAI Combined (IPv4): -192 IPv4 IPs (+0/-12 prefixes)</title>
+    <link rel="alternate" href="https://github.com/lord-alfred/ipranges"/>
+    <updated>2026-08-05T21:23:05Z</updated>
+    <summary type="text">Date: 2026-08-05 (source_first_seen) | Prefixes: 327 (-12) | IPv4 addresses: 42,384 (-192) | Added: 0, Removed: 12 | Source: https://github.com/lord-alfred/ipranges</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:openai-combined-ipv4:2026-08-05:0a7718bc15d5337a232508b8e1313fc485333bd7</id>
+    <title>OpenAI Combined (IPv4): -528 IPv4 IPs (+7/-40 prefixes)</title>
+    <link rel="alternate" href="https://github.com/lord-alfred/ipranges"/>
+    <updated>2026-08-05T03:27:52Z</updated>
+    <summary type="text">Date: 2026-08-05 (source_first_seen) | Prefixes: 339 (-33) | IPv4 addresses: 42,576 (-528) | Added: 7, Removed: 40 | Source: https://github.com/lord-alfred/ipranges</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:openai-combined-ipv4:2026-07-30:b0fe8bfe6c20cf7bcb9532f66fc4aa564f384310</id>
+    <title>OpenAI Combined (IPv4): -32 IPv4 IPs (+0/-2 prefixes)</title>
+    <link rel="alternate" href="https://github.com/lord-alfred/ipranges"/>
+    <updated>2026-07-30T21:21:01Z</updated>
+    <summary type="text">Date: 2026-07-30 (source_first_seen) | Prefixes: 372 (-2) | IPv4 addresses: 43,104 (-32) | Added: 0, Removed: 2 | Source: https://github.com/lord-alfred/ipranges</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:openai-combined-ipv4:2026-07-30:40d855b2a943276f6f2c1ed422b744ea807e9e52</id>
+    <title>OpenAI Combined (IPv4): +608 IPv4 IPs (+40/-2 prefixes)</title>
+    <link rel="alternate" href="https://github.com/lord-alfred/ipranges"/>
+    <updated>2026-07-30T10:33:09Z</updated>
+    <summary type="text">Date: 2026-07-30 (source_first_seen) | Prefixes: 374 (+38) | IPv4 addresses: 43,136 (+608) | Added: 40, Removed: 2 | Source: https://github.com/lord-alfred/ipranges</summary>
+  </entry>
+</feed>

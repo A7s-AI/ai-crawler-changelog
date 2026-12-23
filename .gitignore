@@ -1,0 +1,8 @@
+.cache/
+node_modules/
+.DS_Store
+*.log
+npm-debug.log*
+data/status.json
+data/failure-streak.json
+

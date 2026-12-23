@@ -1,0 +1,39 @@
+{
+  "feed_id": "openai-combined-ipv4",
+  "source": "https://github.com/lord-alfred/ipranges (openai/ipv4.txt, CC0-1.0)",
+  "covers": "OpenAI published lists combined: gptbot.json, searchbot.json, chatgpt-user.json; IPv4 only",
+  "note": "Dates are when that repository first recorded the change, not when OpenAI made it. Before 2025 the source may have tracked fewer lists.",
+  "chart_start_date": "2025-02-25",
+  "total_events": 120,
+  "chart_events": 116,
+  "first_event_date": "2023-08-10",
+  "last_event_date": "2026-12-11",
+  "last_ip_count": 75840,
+  "last_prefix_count": 415,
+  "major_jumps": [
+    {
+      "date": "2026-06-16",
+      "timestamp": "2026-06-16T22:22:51Z",
+      "ip_delta": 32768,
+      "ip_count": 42016,
+      "added": [
+        "9.129.0.0/17"
+      ],
+      "removed": [],
+      "source_commit": "b90ed60045a6ddb88fc8e19c09915a0a2ea26990"
+    },
+    {
+      "date": "2026-10-20",
+      "timestamp": "2026-10-20T19:59:42Z",
+      "ip_delta": 32768,
+      "ip_count": 73760,
+      "added": [
+        "9.129.0.0/16"
+      ],
+      "removed": [
+        "9.129.0.0/17"
+      ],
+      "source_commit": "c88c0041ddbf6ed3b9dc427303f9aaa2265d6cd5"
+    }
+  ]
+}

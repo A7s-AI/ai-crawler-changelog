@@ -1,0 +1,185 @@
+{
+  "schema_version": "1.0",
+  "feeds": [
+    {
+      "id": "openai-gptbot",
+      "vendor": "OpenAI",
+      "label": "OpenAI GPTBot",
+      "enabled": true,
+      "source_url": "https://openai.com/gptbot.json",
+      "docs_url": "https://developers.openai.com/api/docs/bots"
+    },
+    {
+      "id": "openai-searchbot",
+      "vendor": "OpenAI",
+      "label": "OpenAI OAI-SearchBot",
+      "enabled": true,
+      "source_url": "https://openai.com/searchbot.json",
+      "docs_url": "https://developers.openai.com/api/docs/bots"
+    },
+    {
+      "id": "openai-chatgpt-user",
+      "vendor": "OpenAI",
+      "label": "OpenAI ChatGPT-User",
+      "enabled": true,
+      "source_url": "https://openai.com/chatgpt-user.json",
+      "docs_url": "https://developers.openai.com/api/docs/bots"
+    },
+    {
+      "id": "anthropic-claude",
+      "vendor": "Anthropic",
+      "label": "Anthropic Claude Crawlers",
+      "enabled": true,
+      "source_url": "https://claude.com/crawling/bots.json",
+      "docs_url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
+    },
+    {
+      "id": "perplexity-bot",
+      "vendor": "Perplexity",
+      "label": "PerplexityBot",
+      "enabled": true,
+      "source_url": "https://www.perplexity.com/perplexitybot.json",
+      "docs_url": "https://docs.perplexity.ai/docs/resources/perplexity-crawlers"
+    },
+    {
+      "id": "perplexity-user",
+      "vendor": "Perplexity",
+      "label": "Perplexity-User",
+      "enabled": true,
+      "source_url": "https://www.perplexity.com/perplexity-user.json",
+      "docs_url": "https://docs.perplexity.ai/docs/resources/perplexity-crawlers"
+    },
+    {
+      "id": "google-common-crawlers",
+      "vendor": "Google",
+      "label": "Google Common Crawlers",
+      "enabled": true,
+      "source_url": "https://developers.google.com/static/crawling/ipranges/common-crawlers.json",
+      "docs_url": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers?hl=en"
+    },
+    {
+      "id": "google-special-crawlers",
+      "vendor": "Google",
+      "label": "Google Special-Case Crawlers",
+      "enabled": true,
+      "source_url": "https://developers.google.com/static/crawling/ipranges/special-crawlers.json",
+      "docs_url": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-special-case-crawlers?hl=en"
+    },
+    {
+      "id": "google-user-triggered-fetchers",
+      "vendor": "Google",
+      "label": "Google User-Triggered Fetchers",
+      "enabled": true,
+      "source_url": "https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json",
+      "docs_url": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers?hl=en"
+    },
+    {
+      "id": "google-user-triggered-fetchers-google",
+      "vendor": "Google",
+      "label": "Google User-Triggered Fetchers (Google)",
+      "enabled": true,
+      "source_url": "https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers-google.json",
+      "docs_url": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers?hl=en"
+    },
+    {
+      "id": "google-user-triggered-agents",
+      "vendor": "Google",
+      "label": "Google User-Triggered Agents (Google-Agent)",
+      "enabled": true,
+      "source_url": "https://developers.google.com/static/crawling/ipranges/user-triggered-agents.json",
+      "docs_url": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers?hl=en"
+    },
+    {
+      "id": "microsoft-bingbot",
+      "vendor": "Microsoft",
+      "label": "Microsoft Bingbot",
+      "enabled": true,
+      "source_url": "https://www.bing.com/toolbox/bingbot.json",
+      "docs_url": "https://www.bing.com/webmasters/help/which-crawlers-does-bing-use-8c184ec0"
+    },
+    {
+      "id": "apple-applebot",
+      "vendor": "Apple",
+      "label": "Apple Applebot",
+      "enabled": true,
+      "source_url": "https://search.developer.apple.com/applebot.json",
+      "docs_url": "https://support.apple.com/en-us/119829"
+    },
+    {
+      "id": "duckduckgo-duckassistbot",
+      "vendor": "DuckDuckGo",
+      "label": "DuckDuckGo DuckAssistBot",
+      "enabled": true,
+      "source_url": "https://duckduckgo.com/duckassistbot.json",
+      "docs_url": "https://duckduckgo.com/duckduckgo-help-pages/results/duckassistbot"
+    },
+    {
+      "id": "duckduckgo-duckduckbot",
+      "vendor": "DuckDuckGo",
+      "label": "DuckDuckGo DuckDuckBot",
+      "enabled": true,
+      "source_url": "https://duckduckgo.com/duckduckbot.json",
+      "docs_url": "https://duckduckgo.com/duckduckgo-help-pages/results/duckduckbot"
+    },
+    {
+      "id": "commoncrawl-ccbot",
+      "vendor": "Common Crawl",
+      "label": "Common Crawl CCBot",
+      "enabled": true,
+      "source_url": "https://index.commoncrawl.org/ccbot.json",
+      "docs_url": "https://commoncrawl.org/ccbot"
+    },
+    {
+      "id": "mistral-user",
+      "vendor": "Mistral",
+      "label": "MistralAI-User",
+      "enabled": true,
+      "source_url": "https://mistral.ai/mistralai-user-ips.json",
+      "docs_url": "https://docs.mistral.ai/robots"
+    },
+    {
+      "id": "mistral-index",
+      "vendor": "Mistral",
+      "label": "MistralAI-Index",
+      "enabled": true,
+      "source_url": "https://mistral.ai/mistralai-index-ips.json",
+      "docs_url": "https://docs.mistral.ai/robots"
+    },
+    {
+      "id": "mistral-training",
+      "vendor": "Mistral",
+      "label": "MistralAI-Training",
+      "enabled": false,
+      "source_url": null,
+      "docs_url": "https://docs.mistral.ai/robots",
+      "unavailable_reason": "No public JSON IP list URL published on docs.mistral.ai/robots"
+    },
+    {
+      "id": "amazon-amazonbot",
+      "vendor": "Amazon",
+      "label": "Amazonbot",
+      "enabled": false,
+      "source_url": null,
+      "docs_url": "https://developer.amazon.com/docs/amazonbot/amazonbot",
+      "unavailable_reason": "No standalone JSON IP feed verified (HTML docs page only)"
+    },
+    {
+      "id": "meta-crawlers",
+      "vendor": "Meta",
+      "label": "Meta Web Crawlers",
+      "enabled": false,
+      "source_url": null,
+      "docs_url": "https://developers.facebook.com/documentation/sharing/webmasters/web-crawlers",
+      "unavailable_reason": "No public JSON IP list URL published on Meta crawler documentation"
+    },
+    {
+      "id": "bytedance-bytespider",
+      "vendor": "ByteDance",
+      "label": "ByteDance Bytespider",
+      "enabled": false,
+      "source_url": null,
+      "docs_url": null,
+      "unavailable_reason": "No official documentation or public JSON IP list URL found"
+    }
+  ]
+}
