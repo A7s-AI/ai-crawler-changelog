@@ -1,0 +1,17 @@
+name: Smoke Test Action (@v1)
+
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run AI Crawler Check from @v1
+        uses: A7s-AI/ai-crawler-changelog@v1
+        with:
+          url: "https://example.com"
+          fail_on_blocked_search: "false"
