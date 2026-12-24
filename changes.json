@@ -4104,5 +4104,57 @@
       "creation_time": null,
       "source_commit": "6c5ef4399c70e2b0c3632db7669e5ae782e8fa3d"
     }
+  ],
+  "documentation_notes": [
+    {
+      "id": "anthropic-training-signal-2026-10-30",
+      "date": "2026-10-30",
+      "added_date": "2026-12-24",
+      "vendor": "Anthropic",
+      "title": "Anthropic began recognizing a machine-readable AI training preference signal",
+      "title_zh": "Anthropic 自 2026-10-30 起开始识别机器可读的 AI 训练偏好信号",
+      "source_url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+      "quote": "As of October 30, 2026, Anthropic has begun recognizing a machine-readable signal that lets website owners express a preference about whether their content may be used to train AI models."
+    },
+    {
+      "id": "google-training-signal-2026-10-30",
+      "date": "2026-10-30",
+      "added_date": "2026-12-24",
+      "vendor": "Google",
+      "title": "Google announced plans to support a shared AI training control in robots.txt (targeting 2027)",
+      "title_zh": "Google 宣布计划支持 robots.txt 共享 AI 训练控制信号（目标 2027 年）",
+      "source_url": "https://developers.google.com/search/blog/2026/10/ai-training-control",
+      "quote": "Today, we're announcing our plans to support a shared AI training control in robots.txt."
+    },
+    {
+      "id": "microsoft-bing-training-signal-2026-10-30",
+      "date": "2026-10-30",
+      "added_date": "2026-12-24",
+      "vendor": "Microsoft (Bing)",
+      "title": "Microsoft Bing announced shared AI Training and separate AI Grounding preferences (effective 2027-02-01)",
+      "title_zh": "微软 Bing 宣布支持共享 AI 训练偏好并推出独立 AI 引用（Grounding）偏好（2027-02-01 起生效）",
+      "source_url": "https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/",
+      "quote": "Starting February 1, 2027, Microsoft will honor the new preferences as it crawls: AI Training preferences in robots.txt apply to the relevant site or path, while page-level AI Training and AI Grounding preferences apply to individual pages."
+    },
+    {
+      "id": "openai-training-signal-2026-10-30",
+      "date": "2026-10-30",
+      "added_date": "2026-12-24",
+      "vendor": "OpenAI",
+      "title": "OpenAI announced it will honor a shared AI training preference signal in robots.txt (in the coming months)",
+      "title_zh": "OpenAI 宣布将在未来几个月内支持 robots.txt 共享 AI 训练偏好信号",
+      "source_url": "https://openai.com/index/helping-websites-express-ai-training-preferences/",
+      "quote": "We aim to implement the signal in the coming months, and will share another update with details about our implementation when we do so."
+    },
+    {
+      "id": "google-gemininotebook-former-name",
+      "date": "2026-08",
+      "added_date": "2026-12-23",
+      "vendor": "Google",
+      "title": "Google-GeminiNotebook replaced former agent Google-NotebookLM (supported until August 2026)",
+      "title_zh": "Google-GeminiNotebook 接替旧标识 Google-NotebookLM（旧标识支持至 2026 年 8 月）",
+      "source_url": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers?hl=en",
+      "quote": "Former agent (supported until August 2026) Google-NotebookLM"
+    }
   ]
 }

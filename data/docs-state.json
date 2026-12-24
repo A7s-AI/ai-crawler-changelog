@@ -19,27 +19,27 @@
   },
   "google-overview": {
     "url": "https://developers.google.com/crawling/docs/crawlers-fetchers/overview-google-crawlers?hl=en",
-    "sha256": "c187c456013d7b5254098e624b11c23f39ef2179d897e2f84110af006d89c490",
-    "length": 6779,
-    "last_changed_at": "2026-12-23T04:16:20.437Z"
+    "sha256": "36d21f4e686760a64f98d5db4caa80942794d960d611383d3ff4015a1b9cda7d",
+    "length": 7041,
+    "last_changed_at": "2026-12-24T02:03:06.946Z"
   },
   "google-common": {
     "url": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers?hl=en",
-    "sha256": "ee5e33d8796e6b1ebf3bf0bfcf0a9f4aa940ad1fb93936a3cb06161ba20bd91c",
-    "length": 7780,
-    "last_changed_at": "2026-12-23T04:16:20.437Z"
+    "sha256": "bf72bfce2f1e263461ffd1a331cc73b647845555004db168bb9c796c79878671",
+    "length": 8029,
+    "last_changed_at": "2026-12-24T02:03:06.946Z"
   },
   "google-special": {
     "url": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-special-case-crawlers?hl=en",
-    "sha256": "d5446e04562703f5c078fc238dd600bf6a6aa6135a84c42904835acf01652d2e",
-    "length": 8935,
-    "last_changed_at": "2026-12-23T04:16:20.437Z"
+    "sha256": "cc6c0aaba43286ec96ec80606fef2e165c9d7f83bef875f11b827271ff105e62",
+    "length": 9035,
+    "last_changed_at": "2026-12-24T02:03:06.946Z"
   },
   "google-user-fetchers": {
     "url": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers?hl=en",
-    "sha256": "a59646c00021e5f7e763fcb02a43134f1e71c1117916679dd7a901f8a83a573c",
-    "length": 8135,
-    "last_changed_at": "2026-12-23T04:16:20.437Z"
+    "sha256": "9966827e7de3bbe8d3307e1502e239db2e692a5f122963e5134c6dba2eb5c780",
+    "length": 8411,
+    "last_changed_at": "2026-12-24T02:03:06.946Z"
   },
   "bing-crawlers": {
     "url": "https://www.bing.com/webmasters/help/which-crawlers-does-bing-use-8c184ec0",
@@ -91,14 +91,51 @@
   },
   "you-youbot": {
     "url": "https://you.com/docs/youbot",
-    "sha256": "5ac4293d49f8157e176b4e24907659dab231bddc7a96d45529640b5c499f4001",
-    "length": 5053,
-    "last_changed_at": "2026-12-23T03:59:16.280Z"
+    "sha256": "387fc690075773d7bed56fa5936a474ab05586132bb9573e6fa13a0c0c4b34a2",
+    "length": 5572,
+    "last_changed_at": "2026-12-24T02:03:06.946Z"
   },
   "bytedance-toutiao": {
     "url": "https://zhanzhang.toutiao.com/",
     "sha256": "b0ba5b69b5f96f146d1d470c9cfdbcd18ee8e7246a8e6483020e8d55a20d8f09",
     "length": 17,
     "last_changed_at": "2026-12-23T03:59:16.280Z"
+  },
+  "google-ai-training-control-blog": {
+    "url": "https://developers.google.com/search/blog/2026/10/ai-training-control",
+    "sha256": "bdf13fc3c575d605f7c347a7170e53b5a3d75e06f62f822f8d38faf398f76770",
+    "length": 3038,
+    "last_changed_at": "2026-12-24T02:03:06.946Z"
+  },
+  "google-extended-doc": {
+    "url": "https://developers.google.com/crawling/docs/google-extended",
+    "sha256": "a82def1fb3bc25ab51df33f4e8c059704d8586b3e1a37457461c6aa954edbe38",
+    "length": 3328,
+    "last_changed_at": "2026-12-24T02:03:06.946Z"
+  },
+  "bing-ai-preferences-blog": {
+    "url": "https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/",
+    "sha256": "34899454b2f4ba7a5c486ff024aeff4b9963c2d20ab42aa886d8229dedb2fdd8",
+    "length": 12833,
+    "last_changed_at": "2026-12-24T02:03:06.946Z"
+  },
+  "bing-ai-preferences-faq": {
+    "url": "https://www.bing.com/webmasters/help/new-ai-preferences-2t1cc16d",
+    "sha256": null,
+    "length": 41,
+    "last_changed_at": "2026-12-24T02:03:06.946Z",
+    "status": "spa_shell_unreadable"
+  },
+  "openai-ai-training-preferences-blog": {
+    "url": "https://openai.com/index/helping-websites-express-ai-training-preferences/",
+    "sha256": "888634574bade0274306ef97b9559f059dc055cd8b246d7f1b00ac75d2e84009",
+    "length": 2211,
+    "last_changed_at": "2026-12-24T02:03:06.946Z"
+  },
+  "ietf-aipref-training-signal-draft": {
+    "url": "https://datatracker.ietf.org/api/v1/doc/document/draft-kelley-aipref-training-preference-signal/?format=json",
+    "sha256": "5aacba34cd22eb45219107842fe2150210ea0f76864e29c6375e9f8dfc540107",
+    "length": 104,
+    "last_changed_at": "2026-12-24T02:23:12.518Z"
   }
 }

@@ -1,9 +1,19 @@
 # AI Crawler Changelog
 
-Chronological record of observed changes across official AI crawler IP range lists and verified history.
+Chronological record of observed changes across official AI crawler IP range lists and verified vendor documentation.
 
 - Generated: `2026-12-23T04:12:51.785Z`
 - Date labels: `official_live` = fetched directly from the vendor's published JSON; `source_first_seen` = first recorded date in [lord-alfred/ipranges](https://github.com/lord-alfred/ipranges) (CC0-1.0, combined OpenAI IPv4 only); `wayback_first_seen` = first seen in the Wayback Machine.
+
+## Verified Documentation Changes
+
+| Date | Vendor | Change | Source & Verbatim Quote |
+| --- | --- | --- | --- |
+| 2026-10-30 | Anthropic | Anthropic began recognizing a machine-readable AI training preference signal | [source](https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler) · [quote](./QUOTES.md#anthropic-training-signal-2026-10-30) |
+| 2026-10-30 | Google | Google announced plans to support a shared AI training control in robots.txt (targeting 2027) | [source](https://developers.google.com/search/blog/2026/10/ai-training-control) · [quote](./QUOTES.md#google-training-signal-2026-10-30) |
+| 2026-10-30 | Microsoft (Bing) | Microsoft Bing announced shared AI Training and separate AI Grounding preferences (effective 2027-02-01) | [source](https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/) · [quote](./QUOTES.md#microsoft-bing-training-signal-2026-10-30) |
+| 2026-10-30 | OpenAI | OpenAI announced it will honor a shared AI training preference signal in robots.txt (in the coming months) | [source](https://openai.com/index/helping-websites-express-ai-training-preferences/) · [quote](./QUOTES.md#openai-training-signal-2026-10-30) |
+| 2026-08 | Google | Google-GeminiNotebook replaced former agent Google-NotebookLM (supported until August 2026) | [source](https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers?hl=en) · [quote](./QUOTES.md#google-gemininotebook-former-name) |
 
 ## Observed Events
 

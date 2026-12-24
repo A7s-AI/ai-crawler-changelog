@@ -2,10 +2,42 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://github.com/A7s-AI/ai-crawler-changelog/feed.xml</id>
   <title>AI Crawler Changelog</title>
-  <subtitle>Daily verified changes to official AI crawler IP range lists.</subtitle>
-  <link rel="self" type="application/atom+xml" href="https://github.com/A7s-AI/ai-crawler-changelog/feed.xml"/>
+  <subtitle>Daily verified changes to official AI crawler IP range lists and vendor documentation.</subtitle>
+  <link rel="self" type="application/atom+xml" href="https://raw.githubusercontent.com/A7s-AI/ai-crawler-changelog/main/feed.xml"/>
   <link rel="alternate" href="https://github.com/A7s-AI/ai-crawler-changelog"/>
-  <updated>2026-12-23T04:12:51.785Z</updated>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:note:anthropic-training-signal-2026-10-30</id>
+    <title>Anthropic: Anthropic began recognizing a machine-readable AI training preference signal</title>
+    <link rel="alternate" href="https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"/>
+    <published>2026-10-30T00:00:00Z</published>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary type="text">Date: 2026-10-30 (verified_documentation) | Vendor: Anthropic | Quote: &quot;As of October 30, 2026, Anthropic has begun recognizing a machine-readable signal that lets website owners express a preference about whether their content may be used to train AI models.&quot; | Source: https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler | Quotes: https://github.com/A7s-AI/ai-crawler-changelog/blob/main/QUOTES.md#anthropic-training-signal-2026-10-30</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:note:google-training-signal-2026-10-30</id>
+    <title>Google: Google announced plans to support a shared AI training control in robots.txt (targeting 2027)</title>
+    <link rel="alternate" href="https://developers.google.com/search/blog/2026/10/ai-training-control"/>
+    <published>2026-10-30T00:00:00Z</published>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary type="text">Date: 2026-10-30 (verified_documentation) | Vendor: Google | Quote: &quot;Today, we&apos;re announcing our plans to support a shared AI training control in robots.txt.&quot; | Source: https://developers.google.com/search/blog/2026/10/ai-training-control | Quotes: https://github.com/A7s-AI/ai-crawler-changelog/blob/main/QUOTES.md#google-training-signal-2026-10-30</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:note:microsoft-bing-training-signal-2026-10-30</id>
+    <title>Microsoft (Bing): Microsoft Bing announced shared AI Training and separate AI Grounding preferences (effective 2027-02-01)</title>
+    <link rel="alternate" href="https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/"/>
+    <published>2026-10-30T00:00:00Z</published>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary type="text">Date: 2026-10-30 (verified_documentation) | Vendor: Microsoft (Bing) | Quote: &quot;Starting February 1, 2027, Microsoft will honor the new preferences as it crawls: AI Training preferences in robots.txt apply to the relevant site or path, while page-level AI Training and AI Grounding preferences apply to individual pages.&quot; | Source: https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/ | Quotes: https://github.com/A7s-AI/ai-crawler-changelog/blob/main/QUOTES.md#microsoft-bing-training-signal-2026-10-30</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:note:openai-training-signal-2026-10-30</id>
+    <title>OpenAI: OpenAI announced it will honor a shared AI training preference signal in robots.txt (in the coming months)</title>
+    <link rel="alternate" href="https://openai.com/index/helping-websites-express-ai-training-preferences/"/>
+    <published>2026-10-30T00:00:00Z</published>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary type="text">Date: 2026-10-30 (verified_documentation) | Vendor: OpenAI | Quote: &quot;We aim to implement the signal in the coming months, and will share another update with details about our implementation when we do so.&quot; | Source: https://openai.com/index/helping-websites-express-ai-training-preferences/ | Quotes: https://github.com/A7s-AI/ai-crawler-changelog/blob/main/QUOTES.md#openai-training-signal-2026-10-30</summary>
+  </entry>
   <entry>
     <id>tag:ai-crawler-changelog,2026:google-common-crawlers:2026-12-23:2026-12-22T15:55:40.000000</id>
     <title>Google Common Crawlers: baseline 5,088 IPv4 IPs (317 prefixes)</title>
@@ -70,18 +102,18 @@
     <summary type="text">Date: 2026-12-23 (official_live) | Prefixes: 272 (0) | IPv4 addresses: 4,352 (0) | Added: 0, Removed: 0 | Source: https://developers.google.com/static/crawling/ipranges/special-crawlers.json</summary>
   </entry>
   <entry>
-    <id>tag:ai-crawler-changelog,2026:google-user-triggered-fetchers:2026-12-23:2026-12-22T15:55:40.000000</id>
-    <title>Google User-Triggered Fetchers: baseline 17,536 IPv4 IPs (1096 prefixes)</title>
-    <link rel="alternate" href="https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json"/>
-    <updated>2026-12-23T03:59:16.280Z</updated>
-    <summary type="text">Date: 2026-12-23 (official_live) | Prefixes: 1096 (0) | IPv4 addresses: 17,536 (0) | Added: 0, Removed: 0 | Source: https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json</summary>
-  </entry>
-  <entry>
     <id>tag:ai-crawler-changelog,2026:google-user-triggered-fetchers-google:2026-12-23:2026-12-22T15:55:40.000000</id>
     <title>Google User-Triggered Fetchers (Google): baseline 8,064 IPv4 IPs (504 prefixes)</title>
     <link rel="alternate" href="https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers-google.json"/>
     <updated>2026-12-23T03:59:16.280Z</updated>
     <summary type="text">Date: 2026-12-23 (official_live) | Prefixes: 504 (0) | IPv4 addresses: 8,064 (0) | Added: 0, Removed: 0 | Source: https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers-google.json</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:google-user-triggered-fetchers:2026-12-23:2026-12-22T15:55:40.000000</id>
+    <title>Google User-Triggered Fetchers: baseline 17,536 IPv4 IPs (1096 prefixes)</title>
+    <link rel="alternate" href="https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json"/>
+    <updated>2026-12-23T03:59:16.280Z</updated>
+    <summary type="text">Date: 2026-12-23 (official_live) | Prefixes: 1096 (0) | IPv4 addresses: 17,536 (0) | Added: 0, Removed: 0 | Source: https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json</summary>
   </entry>
   <entry>
     <id>tag:ai-crawler-changelog,2026:mistral-index:2026-12-23:2026-04-19T12:00:00.000000</id>
@@ -131,6 +163,14 @@
     <link rel="alternate" href="https://www.perplexity.com/perplexity-user.json"/>
     <updated>2026-12-23T03:59:16.280Z</updated>
     <summary type="text">Date: 2026-12-23 (official_live) | Prefixes: 10 (0) | IPv4 addresses: 10 (0) | Added: 0, Removed: 0 | Source: https://www.perplexity.com/perplexity-user.json</summary>
+  </entry>
+  <entry>
+    <id>tag:ai-crawler-changelog,2026:note:google-gemininotebook-former-name</id>
+    <title>Google: Google-GeminiNotebook replaced former agent Google-NotebookLM (supported until August 2026)</title>
+    <link rel="alternate" href="https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers?hl=en"/>
+    <published>2026-08-01T00:00:00Z</published>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary type="text">Date: 2026-08 (verified_documentation) | Vendor: Google | Quote: &quot;Former agent (supported until August 2026) Google-NotebookLM&quot; | Source: https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers?hl=en | Quotes: https://github.com/A7s-AI/ai-crawler-changelog/blob/main/QUOTES.md#google-gemininotebook-former-name</summary>
   </entry>
   <entry>
     <id>tag:ai-crawler-changelog,2026:openai-combined-ipv4:2026-12-11:8f20c450e2e32bb612fd65d3946b678957f7e294</id>
@@ -320,40 +360,5 @@
     <link rel="alternate" href="https://github.com/lord-alfred/ipranges"/>
     <updated>2026-08-07T00:56:19Z</updated>
     <summary type="text">Date: 2026-08-07 (source_first_seen) | Prefixes: 314 (-3) | IPv4 addresses: 42,176 (-48) | Added: 1, Removed: 4 | Source: https://github.com/lord-alfred/ipranges</summary>
-  </entry>
-  <entry>
-    <id>tag:ai-crawler-changelog,2026:openai-combined-ipv4:2026-08-06:e23188a7d26c97bbed9e356222b50ca0078fe842</id>
-    <title>OpenAI Combined (IPv4): -160 IPv4 IPs (+0/-10 prefixes)</title>
-    <link rel="alternate" href="https://github.com/lord-alfred/ipranges"/>
-    <updated>2026-08-06T03:31:17Z</updated>
-    <summary type="text">Date: 2026-08-06 (source_first_seen) | Prefixes: 317 (-10) | IPv4 addresses: 42,224 (-160) | Added: 0, Removed: 10 | Source: https://github.com/lord-alfred/ipranges</summary>
-  </entry>
-  <entry>
-    <id>tag:ai-crawler-changelog,2026:openai-combined-ipv4:2026-08-05:9bab59f7b6200dacca5ef7acfeb0b95cbe4c89d6</id>
-    <title>OpenAI Combined (IPv4): -192 IPv4 IPs (+0/-12 prefixes)</title>
-    <link rel="alternate" href="https://github.com/lord-alfred/ipranges"/>
-    <updated>2026-08-05T21:23:05Z</updated>
-    <summary type="text">Date: 2026-08-05 (source_first_seen) | Prefixes: 327 (-12) | IPv4 addresses: 42,384 (-192) | Added: 0, Removed: 12 | Source: https://github.com/lord-alfred/ipranges</summary>
-  </entry>
-  <entry>
-    <id>tag:ai-crawler-changelog,2026:openai-combined-ipv4:2026-08-05:0a7718bc15d5337a232508b8e1313fc485333bd7</id>
-    <title>OpenAI Combined (IPv4): -528 IPv4 IPs (+7/-40 prefixes)</title>
-    <link rel="alternate" href="https://github.com/lord-alfred/ipranges"/>
-    <updated>2026-08-05T03:27:52Z</updated>
-    <summary type="text">Date: 2026-08-05 (source_first_seen) | Prefixes: 339 (-33) | IPv4 addresses: 42,576 (-528) | Added: 7, Removed: 40 | Source: https://github.com/lord-alfred/ipranges</summary>
-  </entry>
-  <entry>
-    <id>tag:ai-crawler-changelog,2026:openai-combined-ipv4:2026-07-30:b0fe8bfe6c20cf7bcb9532f66fc4aa564f384310</id>
-    <title>OpenAI Combined (IPv4): -32 IPv4 IPs (+0/-2 prefixes)</title>
-    <link rel="alternate" href="https://github.com/lord-alfred/ipranges"/>
-    <updated>2026-07-30T21:21:01Z</updated>
-    <summary type="text">Date: 2026-07-30 (source_first_seen) | Prefixes: 372 (-2) | IPv4 addresses: 43,104 (-32) | Added: 0, Removed: 2 | Source: https://github.com/lord-alfred/ipranges</summary>
-  </entry>
-  <entry>
-    <id>tag:ai-crawler-changelog,2026:openai-combined-ipv4:2026-07-30:40d855b2a943276f6f2c1ed422b744ea807e9e52</id>
-    <title>OpenAI Combined (IPv4): +608 IPv4 IPs (+40/-2 prefixes)</title>
-    <link rel="alternate" href="https://github.com/lord-alfred/ipranges"/>
-    <updated>2026-07-30T10:33:09Z</updated>
-    <summary type="text">Date: 2026-07-30 (source_first_seen) | Prefixes: 374 (+38) | IPv4 addresses: 43,136 (+608) | Added: 40, Removed: 2 | Source: https://github.com/lord-alfred/ipranges</summary>
   </entry>
 </feed>

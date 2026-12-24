@@ -118,7 +118,7 @@ jobs:
                   `- Previous SHA-256: \`${ch.previous_sha256}\` (${ch.previous_length} chars)`,
                   `- Current SHA-256: \`${ch.current_sha256}\` (${ch.current_length} chars)`,
                   "",
-                  "Please run `npm run verify:quotes` and review whether `data/bots.json` needs an updated verbatim quote.",
+                  "Please run `npm run verify:quotes` and review whether `data/bots.json`, `data/verified-notes.json`, or `data/training-signal.json` needs an updated verbatim quote.",
                   "",
                   `<!-- doc-sha:${ch.id}:${sig} -->`,
                 ].join("\n"),

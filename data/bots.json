@@ -227,9 +227,9 @@
       "docs_id": "bing-crawlers",
       "docs_url": "https://www.bing.com/webmasters/help/which-crawlers-does-bing-use-8c184ec0",
       "ip_list_url": "https://www.bing.com/toolbox/bingbot.json",
-      "respects_robots_txt": "not_stated",
-      "robots_quote": null,
-      "robots_source_url": null
+      "respects_robots_txt": "yes",
+      "robots_quote": "An Allow setting does not override a robots.txt rule blocking Bingbot from crawling.",
+      "robots_source_url": "https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/"
     },
     {
       "vendor": "Apple",

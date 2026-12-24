@@ -1,0 +1,273 @@
+{
+  "schema_version": "1.0",
+  "last_verified": "2026-12-24",
+  "token": "__usage_ai-training",
+  "draft": {
+    "id": "draft-kelley-aipref-training-preference-signal-01",
+    "title": "Machine-Readable Training Preference Signal",
+    "working_group": "IETF AIPREF Working Group",
+    "status": "Internet-Draft",
+    "first_published_date": "2026-10-30",
+    "published_date": "2026-11-16",
+    "expires_date": "2027-05-20",
+    "url": "https://www.ietf.org/archive/id/draft-kelley-aipref-training-preference-signal-01.txt",
+    "quotes": [
+      {
+        "label": "Internet-Draft status and expiry",
+        "quote": "This Internet-Draft will expire on 20 May 2027.",
+        "source_url": "https://www.ietf.org/archive/id/draft-kelley-aipref-training-preference-signal-01.txt"
+      },
+      {
+        "label": "Wildcard User-Agent: * does not match",
+        "quote": "However, wildcard groups (i.e., User-Agent: *) MUST NOT be interpreted as matching the policy token.",
+        "source_url": "https://www.ietf.org/archive/id/draft-kelley-aipref-training-preference-signal-01.txt"
+      },
+      {
+        "label": "Usage preference only, not a crawl directive",
+        "quote": "This policy token is not a directive for crawling behavior.",
+        "source_url": "https://www.ietf.org/archive/id/draft-kelley-aipref-training-preference-signal-01.txt"
+      }
+    ]
+  },
+  "vendors": [
+    {
+      "id": "anthropic",
+      "vendor": "Anthropic",
+      "vendor_zh": "Anthropic",
+      "recognizes_now_en": "Yes, rolling out",
+      "recognizes_now_zh": "已经开始，分批铺开",
+      "effective_date_en": "2026-10-30",
+      "effective_date_zh": "2026-10-30",
+      "precedence_short_en": "`ClaudeBot` rules",
+      "precedence_short_zh": "`ClaudeBot` 的规则",
+      "side_effects_en": "Not stated by vendor",
+      "side_effects_zh": "官方没提",
+      "details_en": "Started recognizing the signal on 2026-10-30 and rolling it out globally over time. For any path where `robots.txt` explicitly names `ClaudeBot`, Anthropic follows the `ClaudeBot` rule even if the general signal says otherwise; otherwise it follows the general signal.",
+      "details_zh": "2026-10-30 起开始识别并全球分批铺开；`robots.txt` 中点名 `ClaudeBot` 的路径以它为准，即使与通用信号相反；未提及 `ClaudeBot` 时按通用信号生效。",
+      "last_verified": "2026-12-24",
+      "quotes": [
+        {
+          "label": "Start date (2026-10-30)",
+          "quote": "As of October 30, 2026, Anthropic has begun recognizing a machine-readable signal that lets website owners express a preference about whether their content may be used to train AI models.",
+          "source_url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
+        },
+        {
+          "label": "Gradual global rollout",
+          "quote": "We’re rolling this out across all of our services over time and globally, and will provide updates on our progress.",
+          "source_url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
+        },
+        {
+          "label": "ClaudeBot precedence over general signal",
+          "quote": "If your robots.txt file names ClaudeBot, we follow that rule, even if your general setting says something different.",
+          "source_url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
+        }
+      ]
+    },
+    {
+      "id": "microsoft-bing",
+      "vendor": "Microsoft",
+      "vendor_zh": "Microsoft",
+      "recognizes_now_en": "No",
+      "recognizes_now_zh": "还没有",
+      "effective_date_en": "2027-02-01",
+      "effective_date_zh": "2027-02-01",
+      "precedence_short_en": "Page-level `ai-training`",
+      "precedence_short_zh": "页面上的 `ai-training` 设置",
+      "side_effects_en": "Legacy `NoArchive`/`NoCache` retired",
+      "side_effects_zh": "旧的 `NoArchive`、`NoCache` 停用",
+      "details_en": "Takes effect from 2027-02-01 as Microsoft crawls. Training and Grounding are independent and both default to `Allow`; page-level `ai-training` overrides `robots.txt`. Grounding has no `robots.txt` syntax—use page `<meta name=\"Bingbot\" content=\"ai-grounding:disallow\">` or HTTP header `X-Robots-Tag: Bingbot: ai-grounding:disallow`. Microsoft also offers `DisallowExtended` (`ai-grounding:disallowextended`), which limits grounding to Microsoft-operated experiences (AI Mode, AI Overview, Copilot, Microsoft 365) and excludes third-party grounding services such as Web IQ and grounding API in Foundry.",
+      "details_zh": "2027-02-01 起随抓取生效；训练与引用（Grounding）是两个独立设置且均默认 `Allow`，页面级 `ai-training` 覆盖 `robots.txt`。引用无 `robots.txt` 写法，须用页面 `<meta name=\"Bingbot\" content=\"ai-grounding:disallow\">` 或响应头 `X-Robots-Tag: Bingbot: ai-grounding:disallow`。此外还提供 `DisallowExtended`（`ai-grounding:disallowextended`）：只允许微软自己的产品（AI Mode、AI Overview、Copilot、Microsoft 365）引用，不给用微软接口的第三方（如 Web IQ 与 Foundry 中的 grounding API）。",
+      "last_verified": "2026-12-24",
+      "quotes": [
+        {
+          "label": "Blog (2026-10-30): effective date and scope",
+          "quote": "Starting February 1, 2027, Microsoft will honor the new preferences as it crawls: AI Training preferences in robots.txt apply to the relevant site or path, while page-level AI Training and AI Grounding preferences apply to individual pages.",
+          "source_url": "https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/"
+        },
+        {
+          "label": "Blog (2026-10-30): page-level overrides robots.txt",
+          "quote": "The new AI Training preference set at a page level overrides the robots.txt setting.",
+          "source_url": "https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/"
+        },
+        {
+          "label": "Blog (2026-10-30): disregarding legacy NoArchive/NoCache site-wide",
+          "quote": "If we detect new AI Training or AI Grounding preferences on a site, we will disregard any NoArchive and NoCache preferences that may remain on that site.",
+          "source_url": "https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/"
+        },
+        {
+          "label": "Blog (2026-10-30): default to Allow for both independent settings",
+          "quote": "Both default to Allow when no applicable preference is published.",
+          "source_url": "https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/"
+        },
+        {
+          "label": "Blog (2026-10-30): no robots.txt syntax for Grounding",
+          "quote": "There is no site-wide robots.txt grounding preference.",
+          "source_url": "https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/"
+        },
+        {
+          "label": "Blog (2026-10-30): DisallowExtended definition",
+          "quote": "Limit grounding use to Microsoft-operated products only: content can inform responses in experiences such as AI Mode, AI Overview, Copilot, and Microsoft 365, but not through grounding services Microsoft provides to third parties, such as Web IQ and grounding API in Foundry.",
+          "source_url": "https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/"
+        },
+        {
+          "label": "Blog (2026-10-30): DisallowExtended syntax",
+          "quote": "Use ai-grounding:disallowextended for the other grounding preferences.",
+          "source_url": "https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/"
+        },
+        {
+          "anchor": "bing-faq-q18",
+          "label": "Bing Webmaster Tools FAQ Q18: March 1 deadline and recrawl gap",
+          "quote": "If you do not record a temporary grounding preference in Bing Webmaster Tools by March 1, 2027, pages using NoArchive or NoCache default to Allow for grounding until Microsoft recrawls them and discovers the new page-level AI Grounding preference. Publishing the page-level preference alone does not make it effective before recrawl.",
+          "source_url": "https://www.bing.com/webmasters/help/new-ai-preferences-2t1cc16d",
+          "manual_browser_verified": true,
+          "verified_date": "2026-12-24"
+        },
+        {
+          "anchor": "bing-faq-q20",
+          "label": "Bing Webmaster Tools FAQ Q20: per-use disregard of NoArchive/NoCache",
+          "quote": "For the corresponding training or grounding use covered by a new preference, Microsoft disregards NoArchive and NoCache and will go back to the original definitions of these terms in traditional search.",
+          "source_url": "https://www.bing.com/webmasters/help/new-ai-preferences-2t1cc16d",
+          "manual_browser_verified": true,
+          "verified_date": "2026-12-24"
+        },
+        {
+          "anchor": "bing-faq-q21",
+          "label": "Bing Webmaster Tools FAQ Q21: future syntax changes and advance notice",
+          "quote": "As the work progresses toward a final standard, Microsoft intends to support it and will provide advance notice of any syntax changes.",
+          "source_url": "https://www.bing.com/webmasters/help/new-ai-preferences-2t1cc16d",
+          "manual_browser_verified": true,
+          "verified_date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": "google",
+      "vendor": "Google",
+      "vendor_zh": "Google",
+      "recognizes_now_en": "No",
+      "recognizes_now_zh": "还没有",
+      "effective_date_en": "Early 2027",
+      "effective_date_zh": "2027 年初",
+      "precedence_short_en": "`Google-Extended` rules",
+      "precedence_short_zh": "`Google-Extended` 的规则",
+      "side_effects_en": "Also stops Gemini Apps grounding; Search unaffected",
+      "side_effects_zh": "Gemini 应用也不再拿你的内容当依据，搜索不受影响",
+      "details_en": "The 2026-10-30 blog post says `in 2027` while the `Google-Extended` documentation says `in early 2027`. When `Google-Extended` is not explicitly specified, Google plans to treat opting out via `__usage_ai-training` as disallowing `Google-Extended` (stopping both foundation-model training and Gemini Apps grounding, though mentions or links on other sites may still appear). No separate \"no training, keep Gemini grounding\" option is documented. Google Search inclusion and ranking are unaffected; AI Overviews and AI Mode are configured separately in Search Console.",
+      "details_zh": "博客写 `in 2027`，`Google-Extended` 文档写 `in early 2027`。未单独写 `Google-Extended` 时，Google 打算把 `__usage_ai-training` 视作禁止 `Google-Extended`（停用模型训练与 Gemini 应用引用，其他网站提到你仍可能出现）；按目前官方说明无“只拒训练、保留 Gemini 引用”写法；Google 搜索收录和排名不受影响，AI Overviews 与 AI Mode 另在 Search Console 中设置。",
+      "last_verified": "2026-12-24",
+      "quotes": [
+        {
+          "label": "Blog (2026-10-30): planned timeline",
+          "quote": "We aim to support this new control along with other AI providers in 2027, and will provide updates on our progress.",
+          "source_url": "https://developers.google.com/search/blog/2026/10/ai-training-control"
+        },
+        {
+          "label": "Blog (2026-10-30): fallback to Google-Extended",
+          "quote": "When a website uses this policy token to opt out of training in its robots.txt file (and Google-Extended is not explicitly specified), Google plans to interpret that as if the publisher had disallowed Google-Extended.",
+          "source_url": "https://developers.google.com/search/blog/2026/10/ai-training-control"
+        },
+        {
+          "label": "Google-Extended docs: early 2027 timeline",
+          "quote": "Google intends to support the shared machine-readable training preference signal (with user-agent: __usage_ai-training) in early 2027.",
+          "source_url": "https://developers.google.com/crawling/docs/google-extended"
+        },
+        {
+          "label": "Google-Extended docs: Search inclusion and ranking unaffected",
+          "quote": "Google-Extended doesn't impact a site's inclusion in Google Search nor is it used as a ranking signal in Google Search.",
+          "source_url": "https://developers.google.com/crawling/docs/google-extended"
+        },
+        {
+          "label": "Google-Extended docs: AI Overviews & AI Mode via Search Console",
+          "quote": "To manage whether your content is used for grounding in generative AI features on Google Search (such as AI Overviews and AI Mode), use the Search generative AI control in Google Search Console.",
+          "source_url": "https://developers.google.com/crawling/docs/google-extended"
+        },
+        {
+          "label": "Blog (2026-10-30): allowing Google-Extended enables Gemini Apps grounding",
+          "quote": "Websites that specifically allow Google-Extended are eligible to appear in responses and receive clicks via grounding in Gemini Apps.",
+          "source_url": "https://developers.google.com/search/blog/2026/10/ai-training-control"
+        },
+        {
+          "label": "Google-Extended docs: restricts downstream training and non-Search grounding",
+          "quote": "Google's systems then apply the status to restrict downstream training and non-Search grounding for pages and sites that have disallowed Google-Extended.",
+          "source_url": "https://developers.google.com/crawling/docs/google-extended"
+        },
+        {
+          "label": "Google-Extended docs: third-party mentions",
+          "quote": "Even if your website disallows Google-Extended, if other websites (that haven't disallowed Google-Extended) mention or link to your site, then your site might be mentioned or linked to in generative AI responses as a result.",
+          "source_url": "https://developers.google.com/crawling/docs/google-extended"
+        }
+      ]
+    },
+    {
+      "id": "openai",
+      "vendor": "OpenAI",
+      "vendor_zh": "OpenAI",
+      "recognizes_now_en": "No",
+      "recognizes_now_zh": "还没有",
+      "effective_date_en": "Coming months",
+      "effective_date_zh": "未来几个月",
+      "precedence_short_en": "Not stated by vendor",
+      "precedence_short_zh": "官方没说明",
+      "side_effects_en": "Not stated by vendor",
+      "side_effects_zh": "官方没提",
+      "details_en": "Plans to implement the signal `in the coming months` with no fixed date. The announcement states that existing `robots.txt` controls will continue to apply, but does not specify precedence when rules conflict with `GPTBot`.",
+      "details_zh": "计划在未来几个月（`in the coming months`）实现，未定具体日期；公告仅称既有 `robots.txt` 控制继续有效，未说明与 `GPTBot` 规则冲突时听谁的。",
+      "last_verified": "2026-12-24",
+      "quotes": [
+        {
+          "label": "Planned rollout timeframe",
+          "quote": "We aim to implement the signal in the coming months, and will share another update with details about our implementation when we do so.",
+          "source_url": "https://openai.com/index/helping-websites-express-ai-training-preferences/"
+        },
+        {
+          "label": "Existing crawler controls remain (conflict precedence not stated)",
+          "quote": "This new signal will not replace the controls we already provide through robots.txt.",
+          "source_url": "https://openai.com/index/helping-websites-express-ai-training-preferences/"
+        }
+      ]
+    }
+  ],
+  "microsoft_legacy_timeline": [
+    {
+      "id": "bing-legacy-2026-10-30",
+      "date": "2026-10-30",
+      "event_en": "Microsoft announces the new shared AI Training preference (`__usage_ai-training`) and separate page-level AI Grounding preference, replacing `NoArchive` and `NoCache` for AI uses.",
+      "event_zh": "微软发布新偏好公告，宣布支持共享 AI Training 偏好并推出独立页面级 AI Grounding 偏好，逐步替代 `NoArchive`/`NoCache`。",
+      "source_url": "https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/",
+      "quote": "These preferences will replace existing Microsoft preferences NoArchive and NoCache for training and grounding, allowing for greater flexibility and enhanced preference clarity."
+    },
+    {
+      "id": "bing-legacy-2026-12-15",
+      "date": "2026-12-15",
+      "event_en": "Bing Webmaster Tools opens temporary Grounding transition preferences—only for sites already using `NoArchive` or `NoCache` as of this date.",
+      "event_zh": "Bing Webmaster Tools 向当日已使用 `NoArchive`/`NoCache` 的站点开放临时 Grounding 过渡设置。",
+      "source_url": "https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/",
+      "quote": "December 15, 2026 – temporary grounding transition preferences open in Bing Webmaster Tools: this transition applies only to and is only available for sites using NoArchive or NoCache as of that date."
+    },
+    {
+      "id": "bing-legacy-2027-02-01",
+      "date": "2027-02-01",
+      "event_en": "Microsoft begins honoring the new AI Training and AI Grounding preferences as pages are crawled.",
+      "event_zh": "微软开始随抓取按新的 AI Training 与 AI Grounding 偏好生效。",
+      "source_url": "https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/",
+      "quote": "February 1, 2027 – new preferences begin taking effect: Microsoft starts honoring AI Training and AI Grounding preferences as pages are crawled."
+    },
+    {
+      "id": "bing-legacy-2027-03-01",
+      "date": "2027-03-01",
+      "event_en": "Legacy tags stop applying to both training and grounding. Pages without a temporary preference recorded in Bing Webmaster Tools default to `Allow` for grounding until Microsoft recrawls them and discovers the new page-level preference.",
+      "event_zh": "旧标签对训练和引用都失效。没在 Bing 站长工具登记临时设置的页面，在微软重新抓到页面上的新设置之前，引用按“允许”处理。",
+      "source_url": "https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/",
+      "faq_anchor": "bing-faq-q18",
+      "quote": "To maintain your chosen preferences, complete the steps above by March 1, 2027; after that date, NoArchive and NoCache will no longer be read as a preference for training or grounding."
+    },
+    {
+      "id": "bing-legacy-2027-09-30",
+      "date": "2027-09-30",
+      "event_en": "Latest expiry date for temporary Bing Webmaster Tools Grounding preferences (or earlier when Microsoft recrawls the page and reads its new on-page AI Grounding preference, whichever comes first).",
+      "event_zh": "临时 Bing Webmaster Tools Grounding 设置最晚到期日（或页面被重抓并读到新 AI Grounding 偏好时提前结束，以较早者为准）。",
+      "source_url": "https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/",
+      "quote": "September 30, 2027 – temporary preferences expire: a temporary grounding preference remains in effect until this date or until Microsoft recrawls the page and discovers its new AI Grounding preference, whichever occurs first."
+    }
+  ]
+}

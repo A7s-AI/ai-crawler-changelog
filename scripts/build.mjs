@@ -44,6 +44,7 @@ function main() {
   const botsDoc = readJsonIfExists(path.join(REPO_ROOT, "data", "bots.json"), { bots: [] });
   const feedsDoc = readJsonIfExists(path.join(REPO_ROOT, "data", "feeds.json"), { feeds: [] });
   const notesDoc = readJsonIfExists(path.join(REPO_ROOT, "data", "verified-notes.json"), { notes: [] });
+  const trainingSignal = readJsonIfExists(path.join(REPO_ROOT, "data", "training-signal.json"), null);
   const openaiMeta = readJsonIfExists(path.join(REPO_ROOT, "data", "openai-combined-meta.json"), {});
 
   const bots = botsDoc.bots ?? [];
@@ -86,20 +87,21 @@ function main() {
   const svg = renderOpenAiCombinedSvg(openaiHistory, openaiMeta);
   writeTextAtomic(path.join(REPO_ROOT, "assets", "openai-combined-ipv4.svg"), svg);
 
-  const quotesMd = renderQuotesMd(bots, verifiedNotes);
+  const quotesMd = renderQuotesMd(bots, verifiedNotes, trainingSignal);
   writeTextAtomic(path.join(REPO_ROOT, "QUOTES.md"), quotesMd);
 
   const changesObj = buildChangesJson(events, {
     generatedAt: latestTimestamp,
     feedsCount: rawFeeds.filter((f) => f.enabled).length,
     botsCount: bots.length,
+    verifiedNotes,
   });
   writeJsonAtomic(path.join(REPO_ROOT, "changes.json"), changesObj);
 
-  const changelogMd = renderChangelogMd(events, { generatedAt: latestTimestamp });
+  const changelogMd = renderChangelogMd(events, { generatedAt: latestTimestamp, verifiedNotes });
   writeTextAtomic(path.join(REPO_ROOT, "CHANGELOG.md"), changelogMd);
 
-  const atomXml = renderAtomFeedXml(events, { generatedAt: latestTimestamp });
+  const atomXml = renderAtomFeedXml(events, { generatedAt: latestTimestamp, verifiedNotes });
   writeTextAtomic(path.join(REPO_ROOT, "feed.xml"), atomXml);
 
   const readmeEn = renderReadmeEn({
@@ -108,6 +110,7 @@ function main() {
     events,
     verifiedNotes,
     openaiMeta,
+    trainingSignal,
   });
   writeTextAtomic(path.join(REPO_ROOT, "README.md"), readmeEn);
 
@@ -117,6 +120,7 @@ function main() {
     events,
     verifiedNotes,
     openaiMeta,
+    trainingSignal,
   });
   writeTextAtomic(path.join(REPO_ROOT, "README.zh-CN.md"), readmeZh);
 

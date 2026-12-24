@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "docs": [
+    {
+      "id": "google-ai-training-control-blog",
+      "vendor": "Google",
+      "url": "https://developers.google.com/search/blog/2026/10/ai-training-control",
+      "purpose": "shared_training_signal"
+    },
+    {
+      "id": "google-extended-doc",
+      "vendor": "Google",
+      "url": "https://developers.google.com/crawling/docs/google-extended",
+      "purpose": "shared_training_signal"
+    },
+    {
+      "id": "bing-ai-preferences-blog",
+      "vendor": "Microsoft",
+      "url": "https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/",
+      "purpose": "shared_training_signal"
+    },
+    {
+      "id": "bing-ai-preferences-faq",
+      "vendor": "Microsoft",
+      "url": "https://www.bing.com/webmasters/help/new-ai-preferences-2t1cc16d",
+      "purpose": "shared_training_signal",
+      "spa_shell_tolerant": true,
+      "min_content_length": 200,
+      "note": "Client-rendered SPA shell (returns ~41 chars after script stripping or intermittent HTTP 522). Track hash only once readable body text (>= 200 chars) is served."
+    },
+    {
+      "id": "openai-ai-training-preferences-blog",
+      "vendor": "OpenAI",
+      "url": "https://openai.com/index/helping-websites-express-ai-training-preferences/",
+      "purpose": "shared_training_signal"
+    },
+    {
+      "id": "ietf-aipref-training-signal-draft",
+      "vendor": "IETF",
+      "url": "https://datatracker.ietf.org/api/v1/doc/document/draft-kelley-aipref-training-preference-signal/?format=json",
+      "purpose": "shared_training_signal",
+      "json_fields": ["rev", "expires", "states"]
+    }
+  ]
+}
